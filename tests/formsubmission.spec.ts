@@ -8,14 +8,14 @@ test.describe('Form Submission Page Tests', () => {
     await formPage.navigate('https://demoqa.com/text-box');
     await formPage.submitForm(
       'Ritik',
-      'P',
+      'ritik@example.com',
       '123 Main Street',
       '456 Permanent Avenue'
     );
 
     await expect(formPage.outputSection).toContainText('Name:Ritik');
-    await expect(formPage.outputSection).toContainText('LastName:P');
-    await expect(formPage.outputSection).toContainText('Current Address:123 Main Street');
-    await expect(formPage.outputSection).toContainText('Permanent Address:456 Permanent Avenue');
+    await expect(formPage.outputSection).toContainText('Email:ritik@example.com');
+    await expect(formPage.outputSection).toContainText('Current Address :123 Main Street');
+    await expect(formPage.outputSection).toContainText('Permananet Address :456 Permanent Avenue');
   });
 });
